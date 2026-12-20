@@ -1,0 +1,42 @@
+
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="questcore"
+version="1.0.0"
+displayName="QuestCore"
+authors="QuestCore"
+description='''
+A Hardcore survival challenge powered by Daily Quests.
+Fail daily quests and permanently lose maximum health.
+'''
+
+[[dependencies.questcore]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.questcore]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.questcore]]
+modId="dailyquests"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.questcore]]
+modId="collective"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
