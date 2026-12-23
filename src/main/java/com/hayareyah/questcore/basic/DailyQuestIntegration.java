@@ -61,13 +61,4 @@ public class DailyQuestIntegration {
 
         return false;
     }
-
-    public static boolean shouldKillPlayer(ServerPlayer player) {
-        if (player.isCreative() || player.isSpectator()) {
-            return false;
-        }
-        return player.isAlive()
-                && player.getHealth() <= 4.0F
-                && hasUnfinishedQuests(player);
-    }
-    }
+}

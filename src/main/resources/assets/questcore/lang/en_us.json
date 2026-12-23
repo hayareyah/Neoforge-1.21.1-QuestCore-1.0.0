@@ -1,7 +1,11 @@
 {
   "questcore.configuration.health_loss": "Health Lost Per Failure",
   "questcore.configuration.minimum_max_health": "Minimum Maximum Health",
-  "questcore.configuration.quest_core_penalties": "Penalties",
+  "questcore.configuration.daily_quest_penalties": "Penalties",
+  "questcore.configuration.daily_quest_misc": "Miscellaneous",
+  "questcore.configuration.auto_hardcore": "Auto Hardcore",
+  "questcore.configuration.restore_health": "Restore Health",
+
   "questcore.message.daily_quest_failed": "You didn't complete your quests and lost %s Max Health Points",
 
   "item.questcore.spectral_token": "Spectral Token",

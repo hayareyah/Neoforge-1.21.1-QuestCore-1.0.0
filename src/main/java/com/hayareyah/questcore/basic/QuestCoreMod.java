@@ -21,7 +21,6 @@ import com.hayareyah.questcore.basic.QuestCoreConfig;
 public class QuestCoreMod {
 
     public static final String MOD_ID = "questcore";
-    public static final boolean autoHardcore = QuestCoreConfig.AUTO_HARDCORE.get();
 
     public QuestCoreMod(IEventBus modEventBus, ModContainer modContainer) {
         ModItems.ITEMS.register(modEventBus);
@@ -43,7 +42,7 @@ public class QuestCoreMod {
             return;
         }
 
-        if (autoHardcore == true){
+        if (QuestCoreConfig.AUTO_HARDCORE.get()) {
             HardcoreManager.enableHardcore(level.getServer());
         }
 
@@ -98,17 +97,6 @@ public class QuestCoreMod {
                 event.getServer()
                         .getPlayerList()
                         .getPlayers()) {
-
-            if (DailyQuestIntegration.shouldKillPlayer(player)) {
-
-                player.sendSystemMessage(
-                        net.minecraft.network.chat.Component.literal(
-                                "You died because you still had unfinished daily quests!"
-                        )
-                );
-
-                player.kill();
-            }
         }
     }
 

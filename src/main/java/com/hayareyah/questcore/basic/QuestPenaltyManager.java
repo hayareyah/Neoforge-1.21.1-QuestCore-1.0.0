@@ -15,7 +15,7 @@ import java.util.UUID;
 
 public class QuestPenaltyManager {
 
-    private static final ResourceLocation PENALTY_ID =
+    public static final ResourceLocation PENALTY_ID =
             ResourceLocation.fromNamespaceAndPath(
                     QuestCoreMod.MOD_ID,
                     "daily_quest_health_penalty"
@@ -107,14 +107,14 @@ public class QuestPenaltyManager {
             double actualPenalty =
                     Math.min(totalHealthLoss, maximumPenalty);
 
-            AttributeModifier modifier =
+            AttributeModifier penaltyModifier =
                     new AttributeModifier(
                             PENALTY_ID,
                             -actualPenalty,
                             AttributeModifier.Operation.ADD_VALUE
                     );
 
-            maxHealth.addOrReplacePermanentModifier(modifier);
+            maxHealth.addOrReplacePermanentModifier(penaltyModifier);
         }
 
         float newMaxHealth =
