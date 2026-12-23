@@ -1,5 +1,5 @@
 
-package com.hayareyah.questcore;
+package com.hayareyah.questcore.misc;
 
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.Difficulty;
@@ -9,9 +9,7 @@ import net.minecraft.world.level.storage.PrimaryLevelData;
 import java.lang.reflect.Field;
 
 public class HardcoreManager {
-
     public static void enableHardcore(MinecraftServer server) {
-
         try {
             if (!(server.getWorldData() instanceof PrimaryLevelData data)) {
                 throw new IllegalStateException(

@@ -1,5 +1,5 @@
 
-package com.hayareyah.questcore;
+package com.hayareyah.questcore.basic;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;

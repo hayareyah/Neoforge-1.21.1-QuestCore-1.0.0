@@ -1,0 +1,10 @@
+{
+  "questcore.configuration.health_loss": "Health Lost Per Failure",
+  "questcore.configuration.minimum_max_health": "Minimum Maximum Health",
+  "questcore.configuration.quest_core_penalties": "Penalties",
+  "questcore.message.daily_quest_failed": "You didn't complete your quests and lost %s Max Health Points",
+
+  "item.questcore.spectral_token": "Spectral Token",
+
+  "death.attack.quest_failing": "%1$s died because of health existence lost"
+}
